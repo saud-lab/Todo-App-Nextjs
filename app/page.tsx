@@ -148,7 +148,6 @@ export default function Home() {
                 Todo
               </h1>
               <p className="mt-1 text-sm text-slate-600">
-                Add, edit, save and delete — with a clean blue/white theme.
               </p>
             </div>
 
@@ -334,7 +333,6 @@ export default function Home() {
         </section>
 
         <p className="mt-5 text-center text-xs text-slate-500">
-          Stored locally in your browser.
         </p>
       </div>
     </div>
